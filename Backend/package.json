@@ -1,0 +1,24 @@
+{
+  "name": "agritech-backend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AgriTech Smart Agriculture Platform - Express, Mongoose & MongoDB Atlas REST API",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "lint": "node scripts/lint.js",
+    "create-admin": "node scripts/createAdmin.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "idn-area-data": "^4.0.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb-memory-server": "^11.4.0",
+    "mongoose": "^9.13.2"
+  },
+  "devDependencies": {}
+}

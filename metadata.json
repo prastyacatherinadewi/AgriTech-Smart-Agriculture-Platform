@@ -1,0 +1,6 @@
+{
+  "name": "AgriTech – Smart Agriculture Platform",
+  "description": "Full-stack MERN precision agriculture platform for farm and crop management, crop and soil health monitoring, weather tracking, rule-based agronomic recommendations, and direct farm-to-market commerce.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

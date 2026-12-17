@@ -1,0 +1,494 @@
+{
+  "common": {
+    "appName": "AgriTech",
+    "loading": "Loading...",
+    "loadingApp": "Loading AgriTech...",
+    "save": "Save",
+    "saving": "Saving...",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "create": "Create",
+    "submit": "Submit",
+    "submitting": "Submitting...",
+    "apply": "Apply",
+    "reset": "Reset",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "view": "View",
+    "details": "Details",
+    "add": "Add",
+    "update": "Update",
+    "refresh": "Refresh",
+    "optional": "Optional",
+    "required": "Required",
+    "status": "Status",
+    "actions": "Actions",
+    "noData": "No records found.",
+    "indonesiaOnly": "Indonesia",
+    "currencyCode": "IDR (Rp)",
+    "language": "Language",
+    "preferredLanguage": "Preferred Language",
+    "english": "English",
+    "indonesian": "Bahasa Indonesia",
+    "signedInAs": "Signed in as @{{username}}",
+    "verifiedConsultant": "Verified Consultant"
+  },
+  "roles": {
+    "admin": "Administrator",
+    "farmer": "Farmer",
+    "farmerConsultant": "Farmer · Verified Consultant",
+    "user": "User",
+    "userConsultant": "User · Verified Consultant",
+    "consultantCenter": "Consultant Center",
+    "switchToFarmer": "Switch to Farmer Workspace",
+    "switchToUser": "Switch to User Portal",
+    "openConsultantCenter": "Open Consultant Center",
+    "farmerMode": "Farmer Mode",
+    "userMode": "User Mode"
+  },
+  "nav": {
+    "sections": {
+      "mainMenu": "MAIN MENU",
+      "farmManagement": "FARM MANAGEMENT",
+      "marketplace": "MARKETPLACE",
+      "shopping": "SHOPPING",
+      "consultation": "CONSULTATION",
+      "community": "COMMUNITY",
+      "account": "ACCOUNT",
+      "consultantCenter": "CONSULTANT CENTER",
+      "userFeatures": "USER FEATURES",
+      "userManagement": "USER MANAGEMENT",
+      "platformManagement": "PLATFORM MANAGEMENT",
+      "reportsAnalytics": "REPORTS & ANALYTICS",
+      "system": "SYSTEM"
+    },
+    "items": {
+      "dashboard": "Dashboard",
+      "farms": "My Farms",
+      "crops": "Crop Management",
+      "cropMonitoring": "Crop Monitoring",
+      "soilMonitoring": "Soil Monitoring",
+      "weather": "Weather Updates",
+      "recommendations": "Recommendations",
+      "marketplace": "Marketplace",
+      "myProducts": "My Products",
+      "addProduct": "Add Product",
+      "myCart": "My Cart",
+      "myOrders": "My Orders",
+      "orderHistory": "Order History",
+      "salesHistory": "Sales History",
+      "expertConsultation": "Expert Consultation",
+      "myConsultations": "My Consultations",
+      "consultation": "Consultation",
+      "consultantCenter": "Consultant Center",
+      "becomeConsultant": "Become a Consultant",
+      "myConsultantApplication": "My Consultant Application",
+      "becomeFarmer": "Become a Farmer",
+      "myApplications": "My Applications",
+      "communityForum": "Community Forum",
+      "notifications": "Notifications",
+      "consultantProfile": "Consultant Profile",
+      "consultationRequests": "Consultation Requests",
+      "mySchedule": "My Schedule",
+      "activeConsultations": "Active Consultations",
+      "consultantMessages": "Messages / Discussions",
+      "consultationHistory": "Consultation History",
+      "consultationReports": "Consultation Reports",
+      "userManagement": "User Management",
+      "farmerManagement": "Farmer Management",
+      "farmerVerification": "Farmer Verification",
+      "consultantVerification": "Consultant Verification",
+      "consultantManagement": "Consultant Management",
+      "marketplaceManagement": "Marketplace Management",
+      "orderManagement": "Order Management",
+      "consultationManagement": "Consultation Management",
+      "communityManagement": "Community Management",
+      "platformAnalytics": "Platform Analytics",
+      "salesReports": "Sales Reports",
+      "userActivityReports": "User Activity Reports",
+      "settings": "Settings",
+      "myProfile": "My Profile",
+      "accountSettings": "Account Settings",
+      "agriculturalLand": "Agricultural Land",
+      "cropsAndYields": "Crops & Yields",
+      "cart": "Cart",
+      "logout": "Logout"
+    }
+  },
+  "region": {
+    "countryLabel": "Country",
+    "countryFixed": "Indonesia (Fixed)",
+    "province": "Province",
+    "regency": "Regency / City",
+    "district": "District",
+    "village": "Village / Sub-district (Optional)",
+    "villageRequired": "Village / Sub-district",
+    "postalCode": "Postal Code",
+    "detailAddress": "Street / Detailed Address",
+    "selectProvince": "Select Province",
+    "selectRegency": "Select Regency / City",
+    "selectDistrict": "Select District",
+    "selectVillage": "Select Village / Sub-district (Optional)",
+    "searchPlaceholder": "Type to filter...",
+    "loadingRegions": "Loading Indonesian regions...",
+    "noMatch": "No matching administrative region",
+    "selectedPath": "Selected Indonesian Region",
+    "timezone": "Timezone"
+  },
+  "auth": {
+    "heroTitle": "Smart Agriculture Platform for Growers, Buyers, and Administrators",
+    "heroSubtitle": "Monitor crops and soil chemistry across Indonesia, track regional weather forecasts, consult verified agronomists, and trade in Indonesian Rupiah (IDR).",
+    "heroFooter": "AgriTech Smart Agriculture Platform · Indonesia Regional Edition",
+    "signInTitle": "Sign In",
+    "signInSubtitle": "Sign in with your Farmer, User, or Administrator account credentials.",
+    "identifier": "Email or Username",
+    "identifierPlaceholder": "email@domain.com or username",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "loginButton": "Login",
+    "loggingIn": "Signing in...",
+    "newToAgriTech": "New to AgriTech?",
+    "createAccountLink": "Create an Account",
+    "signUpHeroTitle": "Join the Smart Agriculture Ecosystem",
+    "signUpHeroSubtitle": "Create your AgriTech account to explore the Indonesian agricultural marketplace, join community discussions, and consult verified agronomists.",
+    "signUpHeroFooter": "Every new account starts as a standard User and can apply for Farmer or Consultant verification inside the platform.",
+    "signUpTitle": "Sign Up",
+    "signUpSubtitle": "Create your AgriTech account with your personal details below.",
+    "fullName": "Full Name",
+    "email": "Email",
+    "username": "Username",
+    "confirmPassword": "Confirm Password",
+    "regionOptional": "Home Region in Indonesia (Optional)",
+    "createAccount": "Create Account",
+    "creatingAccount": "Creating Account...",
+    "alreadyHaveAccount": "Already have an account?",
+    "signInLink": "Sign In",
+    "passwordMismatch": "Password and confirmation password do not match.",
+    "dbUnavailable": "Database connection unavailable. Please verify MongoDB Atlas connection and try again.",
+    "firstRunSetup": "First-run setup: create the initial platform administrator.",
+    "setupInitialAdmin": "Setup Initial Admin",
+    "adminModalTitle": "Initial Administrator Provisioning",
+    "adminModalSubtitle": "Creates the first platform administrator account and locks public setup.",
+    "bootstrapPasscode": "Bootstrap Passcode",
+    "provisionAdmin": "Provision Admin",
+    "provisioning": "Provisioning...",
+    "restoringSession": "Restoring session..."
+  },
+  "status": {
+    "healthy": "Healthy",
+    "optimal": "Optimal",
+    "delivered": "Delivered",
+    "confirmed": "Confirmed",
+    "harvested": "Harvested",
+    "approved": "Approved",
+    "answered": "Answered",
+    "completed": "Completed",
+    "active": "Active",
+    "accepted": "Accepted",
+    "in_progress": "In Progress",
+    "scheduled": "Scheduled",
+    "dispatched": "Dispatched",
+    "attention": "Attention",
+    "moderate": "Moderate",
+    "pending": "Pending",
+    "medium": "Medium",
+    "open": "Open",
+    "flagged": "Flagged",
+    "reschedule_requested": "Reschedule Requested",
+    "revision_requested": "Revision Requested",
+    "critical": "Critical",
+    "depleted": "Depleted",
+    "high": "High",
+    "low": "Low",
+    "none": "None",
+    "rejected": "Rejected",
+    "removed": "Removed",
+    "suspended": "Suspended",
+    "cancelled": "Cancelled",
+    "closed": "Closed",
+    "not_applied": "Not Applied",
+    "planned": "Planned",
+    "seedling": "Seedling",
+    "vegetative": "Vegetative",
+    "flowering": "Flowering",
+    "maturing": "Maturing",
+    "admin": "Administrator",
+    "farmer": "Farmer",
+    "user": "User",
+    "order": "Order",
+    "recommendation": "Recommendation",
+    "monitoring": "Monitoring",
+    "community": "Community",
+    "consultation": "Consultation",
+    "system": "System",
+    "weather": "Weather",
+    "crop": "Crop",
+    "soil": "Soil",
+    "marketplace": "Marketplace",
+    "application": "Application",
+    "rescheduled": "Rescheduled",
+    "resolved": "Resolved",
+    "under_review": "Under Review"
+  },
+  "enums": {
+    "soil": {
+      "Loamy": "Loamy",
+      "Clay": "Clay",
+      "Sandy": "Sandy",
+      "Silty": "Silty",
+      "Peaty": "Peaty",
+      "Chalky": "Chalky"
+    },
+    "irrigation": {
+      "Drip": "Drip Irrigation",
+      "Sprinkler": "Sprinkler",
+      "Surface": "Surface / Furrow",
+      "Rainfed": "Rainfed"
+    },
+    "productCategory": {
+      "Fresh Produce": "Fresh Produce",
+      "Grains & Seeds": "Grains & Seeds",
+      "Fertilizers & Soil": "Fertilizers & Soil",
+      "Irrigation & Tools": "Irrigation & Tools",
+      "Organic Inputs": "Organic Inputs"
+    },
+    "forumCategory": {
+      "Crop Cultivation": "Crop Cultivation",
+      "Soil & Compost": "Soil & Compost",
+      "Irrigation & Water": "Irrigation & Water",
+      "Pest Management": "Pest Management",
+      "Market & Trade": "Market & Trade"
+    },
+    "consultationCategory": {
+      "Crop Cultivation": "Crop Cultivation",
+      "Soil Health": "Soil Health",
+      "Pest & Disease": "Pest & Disease",
+      "Irrigation": "Irrigation",
+      "Agribusiness": "Agribusiness"
+    },
+    "recommendationCategory": {
+      "Watering": "Watering",
+      "Fertilizer": "Fertilizer",
+      "Soil Improvement": "Soil Improvement",
+      "Crop Maintenance": "Crop Maintenance"
+    },
+    "orderStatus": {
+      "Pending": "Pending",
+      "Confirmed": "Confirmed",
+      "Dispatched": "Dispatched",
+      "Delivered": "Delivered",
+      "Cancelled": "Cancelled"
+    }
+  },
+  "weather": {
+    "title": "Weather Information & Forecast",
+    "subtitle": "Indonesian regional agricultural meteorology, rainfall outlook, and plot-specific telemetry.",
+    "chooseLocation": "Choose Location",
+    "chooseLocationTitle": "Choose Indonesian Location",
+    "chooseLocationSubtitle": "Select Province, Regency/City, and District to check weather conditions.",
+    "applyLocation": "Apply Location",
+    "myFarmWeather": "My Farm Weather",
+    "allCustomLocations": "Selected Region",
+    "selectFarmPlaceholder": "Select one of your farm plots...",
+    "refreshForecast": "Refresh Live Weather",
+    "refreshing": "Refreshing...",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "windSpeed": "Wind Speed",
+    "rainfall": "Rainfall",
+    "uvIndex": "UV Index",
+    "forecastTitle": "Multi-Day Weather Outlook",
+    "recordedAt": "Updated at",
+    "liveSource": "Live OpenWeatherMap",
+    "referenceSource": "Reference Data",
+    "missingKeyTitle": "Live Weather Data Unavailable",
+    "missingKeyBody": "OPENWEATHER_API_KEY is not configured on the server. Live weather telemetry will appear once the OpenWeatherMap API key is connected.",
+    "unavailableTitle": "Live Weather Forecast Temporarily Unavailable",
+    "unavailableBody": "Unable to retrieve live meteorological data for this Indonesian location right now. Please try refreshing again shortly.",
+    "missingFarmCoordsTitle": "Farm Location Not Set",
+    "missingFarmCoordsBody": "This farm plot does not yet have complete Indonesian coordinates or region hierarchy. Edit the farm plot or pick a location manually using Choose Location.",
+    "emptyStateTitle": "No Live Weather Data Available",
+    "emptyStateBody": "Live weather information for this location could not be loaded right now. Try selecting another Indonesian location or configure OPENWEATHER_API_KEY."
+  },
+  "profile": {
+    "title": "Profile & Account Settings",
+    "subtitle": "Manage your personal profile, Indonesian region, saved shipping addresses, and account settings.",
+    "profileTab": "My Profile",
+    "settingsTab": "Account Settings",
+    "languageSectionTitle": "Language",
+    "languageHelp": "Select the platform display language.",
+    "savedAddressesTitle": "Saved Indonesian Shipping Addresses",
+    "savedAddressesSubtitle": "Used for fast checkout across the AgriTech marketplace.",
+    "addAddress": "Add Indonesian Address",
+    "editAddress": "Edit Address",
+    "addressLabel": "Address Label (e.g. Home, Warehouse, Farm)",
+    "recipientName": "Recipient Name",
+    "phone": "Phone / WhatsApp",
+    "setDefault": "Set as default address",
+    "defaultBadge": "Default",
+    "noAddresses": "No saved Indonesian shipping addresses yet."
+  },
+  "cart": {
+    "title": "My Shopping Cart",
+    "empty": "Your cart is currently empty.",
+    "browseMarketplace": "Browse Marketplace",
+    "subtotal": "Subtotal",
+    "total": "Total (IDR)",
+    "shippingAddress": "Indonesian Shipping Address",
+    "useSavedAddress": "Use Saved Address",
+    "enterNewAddress": "Enter New Indonesian Address",
+    "orderNotes": "Order Notes (Optional)",
+    "placeOrder": "Place Order",
+    "placingOrder": "Placing Order...",
+    "inStock": "in stock",
+    "clearCart": "Clear Cart"
+  },
+  "marketplace": {
+    "title": "Agricultural Marketplace",
+    "myProductsTitle": "My Products",
+    "subtitle": "Buy and sell verified Indonesian farm produce, seeds, fertilizers, and equipment in Rupiah (IDR).",
+    "addProduct": "Add Product",
+    "priceIdr": "Price (IDR / Rp)",
+    "unit": "Unit (e.g. kg, karung 25kg, liter, unit)",
+    "stock": "Stock Quantity",
+    "addToCart": "Add to Cart",
+    "outOfStock": "Out of Stock",
+    "sellerLocation": "Origin"
+  },
+  "landing": {
+    "nav": {
+      "home": "Home",
+      "about": "About Us",
+      "features": "Features",
+      "login": "Login",
+      "register": "Register",
+      "dashboard": "Go to Dashboard"
+    },
+    "hero": {
+      "headline": "Smart Agriculture for a Better Future",
+      "subtitle": "Empowering farmers through smart technology, sustainable agriculture, and better market access.",
+      "primaryCta": "Get Started",
+      "secondaryCta": "Explore Features",
+      "heroImageAlt": "AgriTech digital agriculture management dashboard preview"
+    },
+    "showcase": {
+      "title": "Inside the AgriTech Digital Platform",
+      "subtitle": "Purpose-built digital workspaces connecting farm telemetry, Indonesian weather forecasting, soil science, marketplace trade in Rupiah, and agronomist guidance.",
+      "items": [
+        {
+          "title": "AgriTech Unified Dashboard",
+          "description": "Track active farms, expected yield volume, crop health distribution, and regional weather snapshots from a single command view."
+        },
+        {
+          "title": "Crop & Land Monitoring",
+          "description": "Log growth stages, leaf vigor, and pest pressure across Indonesian farm plots to detect crop stress before harvest loss."
+        },
+        {
+          "title": "Agricultural Weather & Forecasts",
+          "description": "Follow live regional conditions and multi-day rainfall outlooks tailored to Indonesian provinces, regencies, and districts."
+        },
+        {
+          "title": "Soil Health & Fertility Analytics",
+          "description": "Monitor soil pH, moisture percentage, temperature, and NPK nutrient trends for balanced fertilization planning."
+        },
+        {
+          "title": "Agricultural Marketplace (IDR)",
+          "description": "Connect Indonesian growers and buyers directly with transparent Rupiah pricing, stock visibility, and nationwide checkout."
+        },
+        {
+          "title": "Expert Agronomist Consultation",
+          "description": "Schedule structured sessions, share field photos, and receive verified agronomic recommendations from certified specialists."
+        },
+        {
+          "title": "Farm & Land Plots",
+          "description": "Register Indonesian farm locations down to sub-district level with plot acreage, soil profiles, and irrigation methods."
+        },
+        {
+          "title": "Crop Inventory & Cycles",
+          "description": "Manage planted varieties, planting and harvest schedules, phenological growth stages, and estimated yields."
+        }
+      ]
+    },
+    "about": {
+      "title": "Built for Modern Indonesian Agribusiness",
+      "subtitle": "AgriTech bridges fragmented agricultural workflows by uniting field operations, environmental telemetry, direct farm commerce, and verified expert guidance in one platform.",
+      "cards": [
+        {
+          "title": "For Farmers & Growers",
+          "description": "Replace manual notebooks with structured land records, crop and soil health tracking, actionable care recommendations, and direct marketplace access."
+        },
+        {
+          "title": "For Buyers & Partners",
+          "description": "Source verified farm produce, seeds, fertilizers, and equipment directly from Indonesian farmers in Rupiah with clear order tracking."
+        },
+        {
+          "title": "For Agricultural Consultants",
+          "description": "Manage advisory requests, coordinate schedules, guide growers through live chat, and issue structured agronomic field reports."
+        }
+      ]
+    },
+    "features": {
+      "title": "Nine Core Platform Capabilities",
+      "subtitle": "Every tool needed to cultivate sustainably, respond to weather shifts, trade fairly, and learn together.",
+      "items": [
+        {
+          "title": "Farm Management",
+          "description": "Register Indonesian farm plots with cascading regional location, hectare size, soil type, and irrigation method."
+        },
+        {
+          "title": "Crop Management",
+          "description": "Plan plantings, monitor varieties, track growth phases from seedling to harvest, and estimate expected yields."
+        },
+        {
+          "title": "Crop Monitoring",
+          "description": "Record field observations, leaf color indices, and pest pressure levels with instant plot health classification."
+        },
+        {
+          "title": "Soil Monitoring",
+          "description": "Track soil pH, moisture, temperature, and NPK nutrient balance over time to protect long-term land fertility."
+        },
+        {
+          "title": "Weather Updates",
+          "description": "Inspect live meteorological conditions and forecasts across Indonesian provinces, regencies, districts, and farm plots."
+        },
+        {
+          "title": "Agricultural Recommendations",
+          "description": "Receive rule-driven irrigation, fertilization, and soil-care guidance triggered automatically from your field logs."
+        },
+        {
+          "title": "Agricultural Marketplace",
+          "description": "List harvests and agricultural supplies in Indonesian Rupiah (Rp), manage shopping carts, and fulfill verified orders."
+        },
+        {
+          "title": "Expert Consultation",
+          "description": "Connect with verified agricultural consultants for diagnosis, scheduled advisory sessions, and written field reports."
+        },
+        {
+          "title": "Community Forum",
+          "description": "Exchange practical cultivation insights, soil tips, and market experiences with farmers and experts nationwide."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to modernize your agricultural operations?",
+      "subtitle": "Create your account to explore the marketplace, join discussions, or apply for Farmer and Consultant verification.",
+      "primary": "Create Free Account",
+      "secondary": "Sign In"
+    },
+    "footer": {
+      "description": "Smart agriculture platform connecting Indonesian farmers, buyers, and verified agronomic consultants across cultivation, weather intelligence, and marketplace trade.",
+      "navigationTitle": "Platform",
+      "standardsTitle": "Regional Coverage",
+      "standardsNote": "Built for Indonesia, with bilingual support for English and Indonesian.",
+      "copyright": "AgriTech – Smart Agriculture Platform. All rights reserved."
+    }
+  }
+}

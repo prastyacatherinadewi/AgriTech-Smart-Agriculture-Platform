@@ -1,0 +1,494 @@
+{
+  "common": {
+    "appName": "AgriTech",
+    "loading": "Memuat...",
+    "loadingApp": "Memuat AgriTech...",
+    "save": "Simpan",
+    "saving": "Menyimpan...",
+    "cancel": "Batal",
+    "edit": "Ubah",
+    "delete": "Hapus",
+    "create": "Buat",
+    "submit": "Kirim",
+    "submitting": "Mengirim...",
+    "apply": "Terapkan",
+    "reset": "Atur Ulang",
+    "search": "Cari",
+    "filter": "Filter",
+    "all": "Semua",
+    "close": "Tutup",
+    "back": "Kembali",
+    "next": "Lanjut",
+    "confirm": "Konfirmasi",
+    "yes": "Ya",
+    "no": "Tidak",
+    "view": "Lihat",
+    "details": "Detail",
+    "add": "Tambah",
+    "update": "Perbarui",
+    "refresh": "Segarkan",
+    "optional": "Opsional",
+    "required": "Wajib",
+    "status": "Status",
+    "actions": "Aksi",
+    "noData": "Tidak ada data ditemukan.",
+    "indonesiaOnly": "Indonesia",
+    "currencyCode": "IDR (Rp)",
+    "language": "Bahasa",
+    "preferredLanguage": "Bahasa Pilihan",
+    "english": "English",
+    "indonesian": "Bahasa Indonesia",
+    "signedInAs": "Masuk sebagai @{{username}}",
+    "verifiedConsultant": "Konsultan Terverifikasi"
+  },
+  "roles": {
+    "admin": "Administrator",
+    "farmer": "Petani",
+    "farmerConsultant": "Petani · Konsultan Terverifikasi",
+    "user": "Pengguna",
+    "userConsultant": "Pengguna · Konsultan Terverifikasi",
+    "consultantCenter": "Pusat Konsultan",
+    "switchToFarmer": "Beralih ke Ruang Petani",
+    "switchToUser": "Beralih ke Portal Pengguna",
+    "openConsultantCenter": "Buka Pusat Konsultan",
+    "farmerMode": "Mode Petani",
+    "userMode": "Mode Pengguna"
+  },
+  "nav": {
+    "sections": {
+      "mainMenu": "MENU UTAMA",
+      "farmManagement": "MANAJEMEN LAHAN",
+      "marketplace": "MARKETPLACE",
+      "shopping": "BELANJA",
+      "consultation": "KONSULTASI",
+      "community": "KOMUNITAS",
+      "account": "AKUN",
+      "consultantCenter": "PUSAT KONSULTAN",
+      "userFeatures": "FITUR PENGGUNA",
+      "userManagement": "MANAJEMEN PENGGUNA",
+      "platformManagement": "MANAJEMEN PLATFORM",
+      "reportsAnalytics": "LAPORAN & ANALITIK",
+      "system": "SISTEM"
+    },
+    "items": {
+      "dashboard": "Dasbor",
+      "farms": "Lahan Saya",
+      "crops": "Manajemen Tanaman",
+      "cropMonitoring": "Pemantauan Tanaman",
+      "soilMonitoring": "Pemantauan Tanah",
+      "weather": "Informasi Cuaca",
+      "recommendations": "Rekomendasi",
+      "marketplace": "Marketplace",
+      "myProducts": "Produk Saya",
+      "addProduct": "Tambah Produk",
+      "myCart": "Keranjang Saya",
+      "myOrders": "Pesanan Saya",
+      "orderHistory": "Riwayat Pesanan",
+      "salesHistory": "Riwayat Penjualan",
+      "expertConsultation": "Konsultasi Ahli",
+      "myConsultations": "Konsultasi Saya",
+      "consultation": "Konsultasi",
+      "consultantCenter": "Pusat Konsultan",
+      "becomeConsultant": "Daftar Konsultan",
+      "myConsultantApplication": "Pengajuan Konsultan Saya",
+      "becomeFarmer": "Daftar Sebagai Petani",
+      "myApplications": "Pengajuan Saya",
+      "communityForum": "Forum Komunitas",
+      "notifications": "Notifikasi",
+      "consultantProfile": "Profil Konsultan",
+      "consultationRequests": "Permintaan Konsultasi",
+      "mySchedule": "Jadwal Saya",
+      "activeConsultations": "Konsultasi Aktif",
+      "consultantMessages": "Pesan / Diskusi",
+      "consultationHistory": "Riwayat Konsultasi",
+      "consultationReports": "Laporan Konsultasi",
+      "userManagement": "Manajemen Pengguna",
+      "farmerManagement": "Manajemen Petani",
+      "farmerVerification": "Verifikasi Petani",
+      "consultantVerification": "Verifikasi Konsultan",
+      "consultantManagement": "Manajemen Konsultan",
+      "marketplaceManagement": "Manajemen Marketplace",
+      "orderManagement": "Manajemen Pesanan",
+      "consultationManagement": "Manajemen Konsultasi",
+      "communityManagement": "Manajemen Komunitas",
+      "platformAnalytics": "Analitik Platform",
+      "salesReports": "Laporan Penjualan",
+      "userActivityReports": "Laporan Aktivitas Pengguna",
+      "settings": "Pengaturan",
+      "myProfile": "Profil Saya",
+      "accountSettings": "Pengaturan Akun",
+      "agriculturalLand": "Lahan Pertanian",
+      "cropsAndYields": "Tanaman & Hasil Panen",
+      "cart": "Keranjang",
+      "logout": "Keluar"
+    }
+  },
+  "region": {
+    "countryLabel": "Negara",
+    "countryFixed": "Indonesia (Tetap)",
+    "province": "Provinsi",
+    "regency": "Kabupaten / Kota",
+    "district": "Kecamatan",
+    "village": "Desa / Kelurahan (Opsional)",
+    "villageRequired": "Desa / Kelurahan",
+    "postalCode": "Kode Pos",
+    "detailAddress": "Alamat Lengkap / Jalan / RT-RW",
+    "selectProvince": "Pilih Provinsi",
+    "selectRegency": "Pilih Kabupaten / Kota",
+    "selectDistrict": "Pilih Kecamatan",
+    "selectVillage": "Pilih Desa / Kelurahan (Opsional)",
+    "searchPlaceholder": "Ketik untuk mencari...",
+    "loadingRegions": "Memuat wilayah Indonesia...",
+    "noMatch": "Wilayah administratif tidak ditemukan",
+    "selectedPath": "Wilayah Indonesia Terpilih",
+    "timezone": "Zona Waktu"
+  },
+  "auth": {
+    "heroTitle": "Platform Pertanian Cerdas untuk Petani, Pembeli, dan Administrator",
+    "heroSubtitle": "Pantau kondisi tanaman dan tanah di seluruh Indonesia, lihat prakiraan cuaca daerah, konsultasi dengan ahli agronomi terverifikasi, dan bertransaksi dalam Rupiah (Rp).",
+    "heroFooter": "Platform Pertanian Cerdas AgriTech · Edisi Regional Indonesia",
+    "signInTitle": "Masuk",
+    "signInSubtitle": "Masuk menggunakan kredensial akun Petani, Pengguna, atau Administrator Anda.",
+    "identifier": "Email atau Nama Pengguna",
+    "identifierPlaceholder": "email@domain.com atau nama pengguna",
+    "password": "Kata Sandi",
+    "passwordPlaceholder": "Masukkan kata sandi Anda",
+    "loginButton": "Masuk",
+    "loggingIn": "Sedang masuk...",
+    "newToAgriTech": "Baru di AgriTech?",
+    "createAccountLink": "Buat Akun",
+    "signUpHeroTitle": "Bergabung dengan Ekosistem Pertanian Cerdas",
+    "signUpHeroSubtitle": "Buat akun AgriTech untuk menjelajahi marketplace pertanian Indonesia, berdiskusi di forum komunitas, dan berkonsultasi dengan ahli agronomi terverifikasi.",
+    "signUpHeroFooter": "Setiap akun baru dimulai sebagai Pengguna standar dan dapat mengajukan verifikasi Petani atau Konsultan di dalam platform.",
+    "signUpTitle": "Daftar Akun",
+    "signUpSubtitle": "Lengkapi data diri Anda di bawah untuk membuat akun AgriTech.",
+    "fullName": "Nama Lengkap",
+    "email": "Email",
+    "username": "Nama Pengguna",
+    "confirmPassword": "Konfirmasi Kata Sandi",
+    "regionOptional": "Wilayah Domisili di Indonesia (Opsional)",
+    "createAccount": "Buat Akun",
+    "creatingAccount": "Membuat Akun...",
+    "alreadyHaveAccount": "Sudah punya akun?",
+    "signInLink": "Masuk",
+    "passwordMismatch": "Kata sandi dan konfirmasi kata sandi tidak cocok.",
+    "dbUnavailable": "Koneksi database tidak tersedia. Pastikan koneksi MongoDB Atlas aktif lalu coba lagi.",
+    "firstRunSetup": "Pengaturan awal: buat akun administrator utama platform.",
+    "setupInitialAdmin": "Atur Admin Awal",
+    "adminModalTitle": "Penyediaan Administrator Awal",
+    "adminModalSubtitle": "Membuat akun administrator pertama dan mengunci pendaftaran publik admin.",
+    "bootstrapPasscode": "Kode Pengaman Awal",
+    "provisionAdmin": "Buat Admin",
+    "provisioning": "Memproses...",
+    "restoringSession": "Memulihkan sesi..."
+  },
+  "status": {
+    "healthy": "Sehat",
+    "optimal": "Optimal",
+    "delivered": "Terkirim",
+    "confirmed": "Dikonfirmasi",
+    "harvested": "Dipanen",
+    "approved": "Disetujui",
+    "answered": "Terjawab",
+    "completed": "Selesai",
+    "active": "Aktif",
+    "accepted": "Diterima",
+    "in_progress": "Berlangsung",
+    "scheduled": "Terjadwal",
+    "dispatched": "Dikirim",
+    "attention": "Perlu Perhatian",
+    "moderate": "Sedang",
+    "pending": "Menunggu Persetujuan",
+    "medium": "Sedang",
+    "open": "Terbuka",
+    "flagged": "Ditandai",
+    "reschedule_requested": "Minta Jadwal Ulang",
+    "revision_requested": "Perlu Revisi",
+    "critical": "Kritis",
+    "depleted": "Kritis",
+    "high": "Tinggi",
+    "low": "Rendah",
+    "none": "Tidak Ada",
+    "rejected": "Ditolak",
+    "removed": "Dihapus",
+    "suspended": "Ditangguhkan",
+    "cancelled": "Dibatalkan",
+    "closed": "Ditutup",
+    "not_applied": "Belum Mengajukan",
+    "planned": "Direncanakan",
+    "seedling": "Bibit",
+    "vegetative": "Vegetatif",
+    "flowering": "Berbunga",
+    "maturing": "Pematangan",
+    "admin": "Administrator",
+    "farmer": "Petani",
+    "user": "Pengguna",
+    "order": "Pesanan",
+    "recommendation": "Rekomendasi",
+    "monitoring": "Pemantauan",
+    "community": "Komunitas",
+    "consultation": "Konsultasi",
+    "system": "Sistem",
+    "weather": "Cuaca",
+    "crop": "Tanaman",
+    "soil": "Tanah",
+    "marketplace": "Marketplace",
+    "application": "Pengajuan",
+    "rescheduled": "Dijadwalkan Ulang",
+    "resolved": "Terselesaikan",
+    "under_review": "Dalam Peninjauan"
+  },
+  "enums": {
+    "soil": {
+      "Loamy": "Lempung (Loamy)",
+      "Clay": "Tanah Liat (Clay)",
+      "Sandy": "Berpasir (Sandy)",
+      "Silty": "Debu / Aluvial (Silty)",
+      "Peaty": "Gambut (Peaty)",
+      "Chalky": "Berbasa / Kapur (Chalky)"
+    },
+    "irrigation": {
+      "Drip": "Irigasi Tetes",
+      "Sprinkler": "Sprinkler / Semprot",
+      "Surface": "Irigasi Permukaan",
+      "Rainfed": "Tadah Hujan"
+    },
+    "productCategory": {
+      "Fresh Produce": "Hasil Panen Segar",
+      "Grains & Seeds": "Biji-bijian & Benih",
+      "Fertilizers & Soil": "Pupuk & Media Tanam",
+      "Irrigation & Tools": "Irigasi & Peralatan",
+      "Organic Inputs": "Sarana Organik"
+    },
+    "forumCategory": {
+      "Crop Cultivation": "Budidaya Tanaman",
+      "Soil & Compost": "Tanah & Kompos",
+      "Irrigation & Water": "Irigasi & Pengairan",
+      "Pest Management": "Pengendalian Hama",
+      "Market & Trade": "Pasar & Perdagangan"
+    },
+    "consultationCategory": {
+      "Crop Cultivation": "Budidaya Tanaman",
+      "Soil Health": "Kesehatan Tanah",
+      "Pest & Disease": "Hama & Penyakit",
+      "Irrigation": "Irigasi",
+      "Agribusiness": "Agribisnis"
+    },
+    "recommendationCategory": {
+      "Watering": "Penyiraman",
+      "Fertilizer": "Pemupukan",
+      "Soil Improvement": "Perbaikan Tanah",
+      "Crop Maintenance": "Perawatan Tanaman"
+    },
+    "orderStatus": {
+      "Pending": "Menunggu",
+      "Confirmed": "Dikonfirmasi",
+      "Dispatched": "Dikirim",
+      "Delivered": "Selesai / Diterima",
+      "Cancelled": "Dibatalkan"
+    }
+  },
+  "weather": {
+    "title": "Informasi Cuaca dan Prakiraan",
+    "subtitle": "Meteorologi pertanian wilayah Indonesia, prakiraan curah hujan, dan data cuaca lahan spesifik.",
+    "chooseLocation": "Pilih Lokasi",
+    "chooseLocationTitle": "Pilih Lokasi Wilayah Indonesia",
+    "chooseLocationSubtitle": "Pilih Provinsi, Kabupaten/Kota, dan Kecamatan untuk melihat kondisi cuaca.",
+    "applyLocation": "Terapkan Lokasi",
+    "myFarmWeather": "Cuaca Lahan Saya",
+    "allCustomLocations": "Wilayah Terpilih",
+    "selectFarmPlaceholder": "Pilih salah satu lahan pertanian Anda...",
+    "refreshForecast": "Segarkan Cuaca Langsung",
+    "refreshing": "Menyegarkan...",
+    "temperature": "Suhu",
+    "humidity": "Kelembapan",
+    "windSpeed": "Kecepatan Angin",
+    "rainfall": "Curah Hujan",
+    "uvIndex": "Indeks UV",
+    "forecastTitle": "Prakiraan Cuaca Beberapa Hari",
+    "recordedAt": "Diperbarui pada",
+    "liveSource": "OpenWeatherMap Langsung",
+    "referenceSource": "Data Referensi",
+    "missingKeyTitle": "Data Cuaca Langsung Belum Tersedia",
+    "missingKeyBody": "OPENWEATHER_API_KEY belum dikonfigurasi di server. Data cuaca langsung akan tampil setelah kunci API OpenWeatherMap terhubung.",
+    "unavailableTitle": "Prakiraan Cuaca Langsung Tidak Tersedia",
+    "unavailableBody": "Data meteorologi langsung untuk wilayah Indonesia ini belum dapat diambil saat ini. Silakan coba segarkan kembali beberapa saat lagi.",
+    "missingFarmCoordsTitle": "Lokasi Lahan Belum Lengkap",
+    "missingFarmCoordsBody": "Lahan ini belum memiliki koordinat atau wilayah Indonesia yang lengkap. Silakan perbarui data lahan atau gunakan tombol Pilih Lokasi.",
+    "emptyStateTitle": "Data Cuaca Langsung Belum Tersedia",
+    "emptyStateBody": "Informasi cuaca langsung untuk wilayah ini belum dapat dimuat. Coba pilih lokasi Indonesia lain atau periksa konfigurasi OPENWEATHER_API_KEY."
+  },
+  "profile": {
+    "title": "Profil & Pengaturan Akun",
+    "subtitle": "Kelola profil pribadi, wilayah Indonesia, daftar alamat pengiriman tersimpan, dan pengaturan akun.",
+    "profileTab": "Profil Saya",
+    "settingsTab": "Pengaturan Akun",
+    "languageSectionTitle": "Bahasa",
+    "languageHelp": "Pilih bahasa tampilan antarmuka platform.",
+    "savedAddressesTitle": "Alamat Pengiriman Indonesia Tersimpan",
+    "savedAddressesSubtitle": "Digunakan untuk pengisian alamat otomatis saat checkout di marketplace AgriTech.",
+    "addAddress": "Tambah Alamat Indonesia",
+    "editAddress": "Ubah Alamat",
+    "addressLabel": "Label Alamat (mis. Rumah, Gudang, Lahan)",
+    "recipientName": "Nama Penerima",
+    "phone": "Nomor Telepon / WhatsApp",
+    "setDefault": "Jadikan alamat utama",
+    "defaultBadge": "Utama",
+    "noAddresses": "Belum ada alamat pengiriman Indonesia tersimpan."
+  },
+  "cart": {
+    "title": "Keranjang Belanja Saya",
+    "empty": "Keranjang belanja Anda masih kosong.",
+    "browseMarketplace": "Jelajahi Marketplace",
+    "subtotal": "Subtotal",
+    "total": "Total (Rp)",
+    "shippingAddress": "Alamat Pengiriman Indonesia",
+    "useSavedAddress": "Gunakan Alamat Tersimpan",
+    "enterNewAddress": "Isi Alamat Indonesia Baru",
+    "orderNotes": "Catatan Pesanan (Opsional)",
+    "placeOrder": "Buat Pesanan",
+    "placingOrder": "Memproses Pesanan...",
+    "inStock": "tersedia",
+    "clearCart": "Kosongkan Keranjang"
+  },
+  "marketplace": {
+    "title": "Marketplace Pertanian",
+    "myProductsTitle": "Produk Saya",
+    "subtitle": "Jual dan beli hasil panen, benih, pupuk, dan alat pertanian Indonesia dalam mata uang Rupiah (Rp).",
+    "addProduct": "Tambah Produk",
+    "priceIdr": "Harga (Rupiah / Rp)",
+    "unit": "Satuan (mis. kg, karung 25kg, liter, unit)",
+    "stock": "Jumlah Stok",
+    "addToCart": "Tambah ke Keranjang",
+    "outOfStock": "Stok Habis",
+    "sellerLocation": "Asal Wilayah"
+  },
+  "landing": {
+    "nav": {
+      "home": "Beranda",
+      "about": "Tentang Kami",
+      "features": "Fitur",
+      "login": "Masuk",
+      "register": "Daftar",
+      "dashboard": "Ke Dasbor"
+    },
+    "hero": {
+      "headline": "Pertanian Cerdas untuk Masa Depan yang Lebih Baik",
+      "subtitle": "Memberdayakan petani melalui teknologi cerdas, pertanian berkelanjutan, dan akses pasar yang lebih baik.",
+      "primaryCta": "Mulai Sekarang",
+      "secondaryCta": "Jelajahi Fitur",
+      "heroImageAlt": "Pratinjau dasbor platform pertanian digital AgriTech"
+    },
+    "showcase": {
+      "title": "Mengenal Tampilan Platform Digital AgriTech",
+      "subtitle": "Ruang kerja digital terintegrasi yang menghubungkan pemantauan lahan, informasi cuaca Indonesia, kesehatan tanah, marketplace Rupiah, dan konsultasi ahli.",
+      "items": [
+        {
+          "title": "Dasbor Terpadu AgriTech",
+          "description": "Pantau lahan aktif, estimasi hasil panen, distribusi kesehatan tanaman, dan ringkasan cuaca daerah dari satu tampilan terpusat."
+        },
+        {
+          "title": "Pemantauan Tanaman & Lahan",
+          "description": "Catat fase pertumbuhan, kesehatan daun, dan tekanan hama di seluruh lahan Indonesia sebelum berdampak pada hasil panen."
+        },
+        {
+          "title": "Informasi Cuaca dan Prakiraan",
+          "description": "Ikuti kondisi cuaca langsung dan prakiraan curah hujan beberapa hari sesuai provinsi, kabupaten/kota, dan kecamatan di Indonesia."
+        },
+        {
+          "title": "Pemantauan Kondisi & Kesuburan Tanah",
+          "description": "Pantau pH tanah, kelembapan, suhu, serta tren unsur hara NPK untuk perencanaan pemupukan yang tepat."
+        },
+        {
+          "title": "Marketplace Pertanian (IDR)",
+          "description": "Hubungkan petani dan pembeli Indonesia secara langsung dengan harga transparan dalam Rupiah dan pengelolaan pesanan terstruktur."
+        },
+        {
+          "title": "Konsultasi Ahli Pertanian",
+          "description": "Jadwalkan sesi konsultasi, bagikan foto kondisi lahan, dan dapatkan rekomendasi agronomi dari konsultan terverifikasi."
+        },
+        {
+          "title": "Manajemen Lahan & Lokasi",
+          "description": "Kelola daftar lahan pertanian lengkap dengan hierarki wilayah Indonesia, luas hektar, jenis tanah, dan metode irigasi."
+        },
+        {
+          "title": "Inventaris & Siklus Tanaman",
+          "description": "Pantau varietas yang ditanam, jadwal tanam hingga panen, fase pertumbuhan, serta estimasi hasil panen."
+        }
+      ]
+    },
+    "about": {
+      "title": "Dirancang untuk Agribisnis Modern Indonesia",
+      "subtitle": "AgriTech menyatukan pencatatan lahan, pemantauan lingkungan, perdagangan hasil pertanian langsung, dan pendampingan ahli terverifikasi dalam satu platform.",
+      "cards": [
+        {
+          "title": "Untuk Petani & Pelaku Budidaya",
+          "description": "Gantikan catatan manual dengan data lahan terstruktur, pemantauan tanaman dan tanah, rekomendasi perawatan, serta akses pasar langsung."
+        },
+        {
+          "title": "Untuk Pembeli & Mitra Usaha",
+          "description": "Temukan hasil panen, benih, pupuk, dan perlengkapan pertanian terverifikasi langsung dari petani Indonesia dalam Rupiah."
+        },
+        {
+          "title": "Untuk Konsultan Pertanian",
+          "description": "Kelola permintaan konsultasi, atur jadwal pendampingan, berdiskusi dengan petani, dan susun laporan analisis agronomi."
+        }
+      ]
+    },
+    "features": {
+      "title": "Sembilan Fitur Utama Platform",
+      "subtitle": "Seluruh perangkat yang dibutuhkan untuk budidaya berkelanjutan, mitigasi cuaca, perdagangan adil, dan kolaborasi komunitas.",
+      "items": [
+        {
+          "title": "Manajemen Lahan",
+          "description": "Kelola profil lahan pertanian Indonesia lengkap dengan hierarki wilayah, luas hektar, jenis tanah, dan metode irigasi."
+        },
+        {
+          "title": "Manajemen Tanaman",
+          "description": "Rencanakan penanaman, pantau varietas, lacak fase tumbuh dari bibit hingga panen, serta estimasi hasil panen."
+        },
+        {
+          "title": "Pemantauan Tanaman",
+          "description": "Catat pengamatan lapangan, indeks warna daun, dan tingkat serangan hama dengan klasifikasi kesehatan otomatis."
+        },
+        {
+          "title": "Pemantauan Tanah",
+          "description": "Pantau pH tanah, kelembapan, suhu, dan kandungan NPK secara berkala untuk menjaga kesuburan lahan jangka panjang."
+        },
+        {
+          "title": "Informasi Cuaca dan Prakiraan",
+          "description": "Periksa kondisi meteorologi langsung dan prakiraan cuaca di berbagai provinsi, kabupaten/kota, kecamatan, hingga lahan Anda."
+        },
+        {
+          "title": "Rekomendasi Pertanian",
+          "description": "Dapatkan rekomendasi penyiraman, pemupukan, dan perbaikan tanah yang dihasilkan otomatis dari catatan lapangan Anda."
+        },
+        {
+          "title": "Marketplace Pertanian",
+          "description": "Jual hasil panen dan sarana pertanian dalam Rupiah (Rp), kelola keranjang belanja, dan pantau pengiriman pesanan."
+        },
+        {
+          "title": "Konsultasi Ahli",
+          "description": "Terhubung dengan konsultan agronomi terverifikasi untuk diagnosis masalah lahan, sesi diskusi, dan laporan tertulis."
+        },
+        {
+          "title": "Forum Komunitas",
+          "description": "Berbagi praktik budidaya, kiat pengolahan kompos, serta informasi pasar bersama petani dan ahli di seluruh Indonesia."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Siap memodernisasi aktivitas pertanian Anda?",
+      "subtitle": "Buat akun sekarang untuk menjelajahi marketplace, berdiskusi di forum, atau mengajukan verifikasi Petani dan Konsultan.",
+      "primary": "Daftar Akun Gratis",
+      "secondary": "Masuk"
+    },
+    "footer": {
+      "description": "Platform pertanian cerdas yang menghubungkan petani, pembeli, dan konsultan agronomi terverifikasi di Indonesia dalam pengelolaan budidaya, informasi cuaca, dan marketplace.",
+      "navigationTitle": "Navigasi",
+      "standardsTitle": "Cakupan Regional",
+      "standardsNote": "Dibuat untuk wilayah Indonesia, dengan dukungan dwibahasa English dan Bahasa Indonesia.",
+      "copyright": "AgriTech – Platform Pertanian Cerdas. Seluruh hak cipta dilindungi."
+    }
+  }
+}
